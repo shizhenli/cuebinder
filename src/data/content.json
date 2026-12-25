@@ -1,0 +1,1947 @@
+{
+  "slug": "cuebinder",
+  "siteId": "G08-cuebinder",
+  "brandName": "CueBinder",
+  "designVariant": "editorial-warm",
+  "tagline": "Stage Management & Production Rehearsal Binder",
+  "siteUrl": "https://cuebinder.github.io",
+  "basePath": "",
+  "ga4MeasurementId": "",
+  "priceUsd": 19,
+  "checkoutUrl": "https://www.creem.io/payment/prod_7dhJeNcDWPsI3VthSJGXD6",
+  "supportEmail": "lshizhen56@gmail.com",
+  "productName": "Community Theatre Production Binder",
+  "productShortName": "Production Binder",
+  "serviceOnly": false,
+  "niche": "Community and school theatre stage managers",
+  "hero": {
+    "eyebrow": "Rehearsal, cue and production paperwork for real theatre",
+    "titleHtml": "Calls, cues and rehearsal nights — <em>organized before the cast walks in.</em>",
+    "lead": "CueBinder gives community and school stage managers one calm production binder for rehearsal schedules, cue sheets, scene timing and the show budget — so opening night is not held together by three group chats.",
+    "primaryCta": "Try the free rehearsal call builder",
+    "secondaryCta": "Get the $19 production binder",
+    "trust": [
+      "Free calculators, no sign-up",
+      "Built for school and community stages",
+      "Workbook works offline"
+    ],
+    "chip": "Made for volunteer stage managers",
+    "badgeLabel": "Sample tech-week call",
+    "badgeValue": "4h 12m",
+    "badgeNote": "cue-to-cue · 86 cues · 9 scenes",
+    "heroAlt": "Stage manager's production binder with cue sheet, rehearsal calendar and timing notes on a theatre desk"
+  },
+  "seo": {
+    "homeTitle": "Theatre Rehearsal & Stage Management Calculators | CueBinder",
+    "homeDescription": "Free calculators for school and community theatre: build rehearsal calls, estimate tech-week cue-to-cue time, pace scene run-time and allocate a show budget — plus a $19 offline production binder.",
+    "proKitTitle": "CueBinder Community Theatre Production Binder — $19 Offline Stage Manager Kit",
+    "proKitDescription": "Run rehearsals, cue sheets and show budgets from one offline binder. Four linked worksheets for rehearsal calendar, cue tracking, scene timing and production budget. One-time $19.",
+    "guidesTitle": "Stage Management, Rehearsal & Tech Week Guides | CueBinder",
+    "guidesDescription": "Practical guides for community and school stage managers: build a rehearsal schedule, calculate call times, survive cue-to-cue and keep a show budget honest."
+  },
+  "pain": {
+    "eyebrow": "A calmer way to stage a show",
+    "title": "From “I think we blocked that” to a binder the whole team can follow.",
+    "lead": "Community theatre runs on borrowed time and volunteer energy. The paperwork is usually the first thing to slip, which is why rehearsals start late, cues get missed and the budget is discovered after closing night. CueBinder puts the schedule, cue sheet, timing and costs in one place.",
+    "beforeTag": "Before CueBinder",
+    "beforeTitle": "Late calls, lost cues, surprise costs.",
+    "beforeLead": "The rehearsal calendar lives in a group text, the cue sheet is in the stage manager's head, and the budget is a pile of receipts that nobody reconciles until the show closes.",
+    "beforeItems": [
+      "Rehearsal call times calculated in the parking lot instead of the night before.",
+      "Cue sheets recreated for every rehearsal and never fully updated after a change.",
+      "Tech week surprises because scene timing was never measured in advance.",
+      "Ticket revenue and production costs living in separate spreadsheets."
+    ],
+    "afterTag": "With CueBinder",
+    "afterTitle": "Called, timed, budgeted.",
+    "afterLead": "You open one binder, set the rehearsal start and pages, log cues and scene changes, and see the call time, tech-week load and show budget before the first read-through.",
+    "afterItems": [
+      "Rehearsal schedules with realistic break, transition and buffer time built in.",
+      "A cue sheet that tracks cue number, page, cue type, stand-by and execution notes.",
+      "Scene and act run-time estimates that keep the show inside its slot.",
+      "A production budget that compares costs with ticket revenue and break-even attendance."
+    ]
+  },
+  "deliverables": {
+    "head": "What lands in your inbox after checkout",
+    "badges": [
+      "0 monthly fees",
+      "Offline-ready",
+      "Lifetime access"
+    ],
+    "items": [
+      {
+        "icon": "XLSX",
+        "title": "Community Theatre Production Binder",
+        "description": "Four linked worksheets: Rehearsal Calendar, Cue Sheet, Scene Timing and Production Budget.",
+        "file": ".xlsx"
+      },
+      {
+        "icon": "CSV",
+        "title": "Rehearsal & Production Starter",
+        "description": "Editable cast, scene, cue and budget starter rows for a new production.",
+        "file": ".csv"
+      },
+      {
+        "icon": "PDF",
+        "title": "Print-Ready Rehearsal Report",
+        "description": "A compact stage manager report for attendance, notes, cues and next-call changes.",
+        "file": ".pdf"
+      },
+      {
+        "icon": "PDF",
+        "title": "Call & Cue Formula Card",
+        "description": "A one-page desk reference for call times, cue-to-cue estimates, scene timing and break-even math.",
+        "file": "PDF"
+      }
+    ]
+  },
+  "workbook": {
+    "eyebrow": "Workbook preview",
+    "title": "See the production binder before you buy it.",
+    "lead": "Click through the four worksheets. This is the same formula-linked structure you get in the Community Theatre Production Binder — built for a volunteer stage manager with a clipboard and a deadline.",
+    "sideEyebrow": "Workbook preview",
+    "sideTitle": "One show, one binder, one shared source of truth.",
+    "sideLead": "Start with the rehearsal calendar, build the cue sheet, check scene timing and close with a show budget that shows what the run needs to sell.",
+    "stats": [
+      {
+        "value": "4",
+        "label": "linked worksheets in one .xlsx file"
+      },
+      {
+        "value": "0",
+        "label": "monthly fees or subscriptions"
+      }
+    ],
+    "caption": "Also included: a production starter CSV, a print-ready rehearsal report and a one-page call and cue formula card.",
+    "imageAlt": "Illustrated preview of the CueBinder production binder with rehearsal calendar, cue sheet, timing and budget tabs",
+    "tabs": [
+      {
+        "key": "rehearsal",
+        "label": "Rehearsal Calendar",
+        "sheetTitle": "Rehearsal_Calendar.xlsx · The Glass Menagerie · Week 3",
+        "columns": [
+          "Date",
+          "Call",
+          "Pages",
+          "Focus",
+          "Room"
+        ],
+        "numericCols": [
+          1
+        ],
+        "rows": [
+          [
+            "Mon Oct 12",
+            "6:30 PM",
+            "12–19",
+            "Act 1 blocking · Laura + Tom",
+            "Black Box"
+          ],
+          [
+            "Tue Oct 13",
+            "6:30 PM",
+            "20–27",
+            "Act 1 run · all principals",
+            "Black Box"
+          ],
+          [
+            "Wed Oct 14",
+            "7:00 PM",
+            "28–36",
+            "Act 2 blocking · Amanda",
+            "Rehearsal Hall"
+          ],
+          [
+            "Thu Oct 15",
+            "6:30 PM",
+            "12–36",
+            "Stumble-through · full act",
+            "Black Box"
+          ]
+        ],
+        "highlight": [
+          "Week 3",
+          "4 calls",
+          "8 hrs",
+          "Full act",
+          "2 rooms"
+        ],
+        "footer": "Call times include a 15-minute cast call, two 10-minute breaks and a 10% buffer.",
+        "pill": "4 calls · 8 hrs"
+      },
+      {
+        "key": "cues",
+        "label": "Cue Sheet",
+        "sheetTitle": "Cue_Sheet.xlsx · Act 2 · Lights & Sound",
+        "columns": [
+          "Cue",
+          "Page",
+          "Type",
+          "Stand-by",
+          "Note"
+        ],
+        "numericCols": [
+          1
+        ],
+        "rows": [
+          [
+            "L-14",
+            "34",
+            "Lights",
+            "L-13",
+            "Amanda crosses to fire escape"
+          ],
+          [
+            "S-08",
+            "38",
+            "Sound",
+            "S-07",
+            "Rain bed enters under glass"
+          ],
+          [
+            "L-15",
+            "41",
+            "Lights",
+            "L-14",
+            "Warm wash on Laura's memory"
+          ],
+          [
+            "S-09",
+            "44",
+            "Sound",
+            "S-08",
+            "Music fades before final line"
+          ]
+        ],
+        "highlight": [
+          "Act 2",
+          "86 total cues",
+          "38",
+          "14 light / 8 sound",
+          "4 pages"
+        ],
+        "footer": "Cue numbers are locked at paper tech; changes are marked in red on the printed sheet.",
+        "pill": "86 cues tracked"
+      },
+      {
+        "key": "timing",
+        "label": "Scene Timing",
+        "sheetTitle": "Scene_Timing.xlsx · Preview 2 · 68 pages",
+        "columns": [
+          "Scene",
+          "Pages",
+          "Dialogue",
+          "Changes",
+          "Run"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rows": [
+          [
+            "Act 1 · Sc 1",
+            "14",
+            "13.5 min",
+            "1.5 min",
+            "15.0 min"
+          ],
+          [
+            "Act 1 · Sc 2",
+            "18",
+            "17.0 min",
+            "2.0 min",
+            "19.0 min"
+          ],
+          [
+            "Act 2 · Sc 1",
+            "17",
+            "16.0 min",
+            "1.5 min",
+            "17.5 min"
+          ],
+          [
+            "Act 2 · Sc 2",
+            "19",
+            "18.0 min",
+            "2.0 min",
+            "20.0 min"
+          ]
+        ],
+        "highlight": [
+          "Full run",
+          "68 pages",
+          "64.5 min",
+          "7.0 min",
+          "71.5 min"
+        ],
+        "footer": "Dialogue is estimated at 145 words per minute; tech transitions are held separately.",
+        "pill": "71.5 min + 15 min interval"
+      },
+      {
+        "key": "budget",
+        "label": "Production Budget",
+        "sheetTitle": "Production_Budget.xlsx · 4 performances · 180 seats",
+        "columns": [
+          "Line",
+          "Budgeted",
+          "Actual",
+          "Per show",
+          "Note"
+        ],
+        "numericCols": [
+          1,
+          2,
+          3
+        ],
+        "rows": [
+          [
+            "Royalties",
+            "$1,800",
+            "$1,800",
+            "$450",
+            "Paid before rehearsal"
+          ],
+          [
+            "Set + props",
+            "$3,000",
+            "$3,240",
+            "$810",
+            "Lumber and paint run"
+          ],
+          [
+            "Costumes + makeup",
+            "$1,200",
+            "$1,050",
+            "$263",
+            "Volunteer alterations"
+          ],
+          [
+            "Marketing + venue",
+            "$2,500",
+            "$2,610",
+            "$653",
+            "Posters, rights, rental"
+          ]
+        ],
+        "highlight": [
+          "Total",
+          "$8,500",
+          "$8,700",
+          "$2,175",
+          "Before concessions"
+        ],
+        "footer": "Break-even attendance is calculated on the Production Budget tab at the set ticket price.",
+        "pill": "$8,700 show cost"
+      }
+    ]
+  },
+  "homeFaqs": [
+    {
+      "q": "Will this work for a school play with a volunteer stage manager?",
+      "a": "Yes. The binder is written for community and school productions where one person is often managing rehearsals, cues, timing and the budget. The worksheets are plain formulas, not theatre-management software, so a volunteer can learn them in one rehearsal."
+    },
+    {
+      "q": "Is CueBinder a subscription or a one-time purchase?",
+      "a": "It is a one-time purchase of $19. There are no monthly fees, per-show charges or renewals. The free calculators stay free, and the binder files are yours to keep and use offline."
+    },
+    {
+      "q": "Do I need Microsoft Excel or a special script-writing app?",
+      "a": "No. The binder is a standard .xlsx file that opens in Excel, Google Sheets, LibreOffice Calc and Apple Numbers. The starter rows are a .csv, and the rehearsal report and formula card are PDFs. No macros or add-ins are required."
+    },
+    {
+      "q": "Can I reuse the binder for the next production?",
+      "a": "Yes. Save a clean copy as your master template, then duplicate it for the next show. Replace the cast, scene, cue and budget rows while keeping the linked structure and formulas."
+    },
+    {
+      "q": "How do I receive the files and what if I get stuck?",
+      "a": "Files are delivered as an instant digital download after checkout. If a file does not open or you are unsure how to set up your rehearsal calendar or cue sheet, email support and we will help you get the binder running."
+    }
+  ],
+  "pricing": {
+    "eyebrow": "Simple pricing",
+    "title": "One small purchase. A calmer opening night.",
+    "lead": "Start with the free calculators. When you are ready to stop rebuilding the stage manager's binder for every show, the pack is $19 once — and it is yours to keep.",
+    "cardEyebrow": "CueBinder Community Theatre Production Binder",
+    "cardTitle": "Rehearsal, cue, timing and budget paperwork in one place.",
+    "cardLead": "A complete offline stage manager's kit for community and school theatre: rehearsal calendar, cue sheet, scene timing and production budget.",
+    "note": "No subscription. No per-show fees. Works offline.",
+    "features": [
+      "4-tab Community Theatre Production Binder (.xlsx)",
+      "Rehearsal & production starter (.csv) with editable cast, scene and cue rows",
+      "Print-ready rehearsal report with attendance, notes and next-call changes",
+      "Production budget with royalties, set, costumes, marketing and venue lines",
+      "Print-ready rehearsal report + one-page call and cue formula card (PDFs)",
+      "Lifetime access, offline use and no monthly fees"
+    ],
+    "cta": "Get the Binder — $19",
+    "guarantee": "14-day money-back guarantee. If the binder does not fit your rehearsal workflow, email us within 14 days."
+  },
+  "proKit": {
+    "breadcrumb": "Community Theatre Production Binder",
+    "heroEyebrow": "CueBinder Community Theatre Production Binder",
+    "heroTitle": "Run the rehearsal room like a calm, prepared stage manager.",
+    "heroLead": "Stop rebuilding the same call sheet, cue list and show budget for every production. Get one offline binder that keeps rehearsal calls, cues, timing and costs in sync — built for community and school theatre.",
+    "pills": [
+      "Works offline",
+      "Excel, Sheets & Numbers",
+      "Instant download"
+    ],
+    "note": "No monthly fees. No per-show charges. 14-day money-back guarantee.",
+    "cta": "Get the Binder — $19",
+    "previewBtn": "Preview the binder",
+    "previewEyebrow": "Click through the real worksheets",
+    "previewTitle": "See exactly what you are buying.",
+    "previewLead": "Four connected worksheets do the heavy lifting: a rehearsal calendar, cue sheet, scene timing sheet and production budget that shows what the run needs to sell.",
+    "stepsEyebrow": "How it works",
+    "stepsTitle": "Three steps from first read-through to opening night.",
+    "stepsLead": "Set up the show once with your cast, scenes and budget lines. After that, every rehearsal is a short update and every tech week has a realistic plan.",
+    "steps": [
+      {
+        "title": "Build the rehearsal calendar",
+        "description": "Enter rehearsal start times, pages covered, breaks and transitions. The calendar adds buffer time and gives the cast a call time they can trust."
+      },
+      {
+        "title": "Track cues and scene timing",
+        "description": "Log cue number, page, type and stand-by note. Check scene run-time against your slot before tech week so the show does not drift."
+      },
+      {
+        "title": "Price the production and check break-even",
+        "description": "Add royalties, set, costumes, props, venue, marketing and other costs, then compare total cost with projected ticket revenue and break-even attendance."
+      }
+    ],
+    "deliverablesEyebrow": "Your download at a glance",
+    "deliverablesTitle": "Everything included in the $19 binder.",
+    "deliverablesLead": "Instant digital delivery, no subscription and no special software. Open the files on your laptop, keep them offline and use them through every production.",
+    "compareEyebrow": "Free tools vs Pro Binder",
+    "compareTitle": "Free calculators answer one question. The binder runs the whole production.",
+    "compareLead": "The free web calculators stay free. The binder is for stage managers who want a repeatable, offline production record that survives a change of director or venue.",
+    "compareHead": [
+      "What you need",
+      "Free web tools",
+      "Pro Binder · $19"
+    ],
+    "compareRows": [
+      [
+        "Rehearsal schedule",
+        "Build one call with pages, breaks and buffer time",
+        "Rehearsal Calendar tab with weekly dates, rooms, pages and focus notes"
+      ],
+      [
+        "Cue sheet",
+        "Not included",
+        "Cue Sheet tab with cue number, page, type, stand-by and execution note"
+      ],
+      [
+        "Scene timing",
+        "Estimate one scene or act",
+        "Scene Timing tab across every scene with dialogue, staging and transitions"
+      ],
+      [
+        "Tech week load",
+        "Estimate one cue-to-cue period",
+        "Scene Timing tab with dialogue, staging and transition estimates for tech week"
+      ],
+      [
+        "Show budget",
+        "Test one budget scenario",
+        "Production Budget tab with budget vs actual, per-show cost and break-even attendance"
+      ],
+      [
+        "Rehearsal report",
+        "Not included",
+        "Print-ready rehearsal report for stage manager notes and next-call changes"
+      ],
+      [
+        "Price",
+        "$0, forever",
+        "$19 one-time, no subscription"
+      ]
+    ],
+    "faqEyebrow": "Binder questions",
+    "faqTitle": "A few things stage managers ask before checkout.",
+    "faqs": [
+      {
+        "q": "Which spreadsheet apps will open the binder?",
+        "a": "The binder is a standard .xlsx file that opens in Microsoft Excel, Google Sheets, LibreOffice Calc and Apple Numbers. The starter is a plain .csv, and the rehearsal report and formula card are PDFs. No macros or add-ins are required."
+      },
+      {
+        "q": "Can a school theatre department use one copy across several shows?",
+        "a": "Yes. The purchase includes a license to use the templates for your own productions and theatre program. Duplicate the master file for each show, and do not resell or redistribute the template files themselves."
+      },
+      {
+        "q": "Does the binder replace a prompt book?",
+        "a": "It works alongside one. The cue sheet tracks cue numbers, pages, stand-by and execution notes for the stage manager and board operators. A prompt book still holds the script and blocking pages; the binder holds the timing, calls, cue log and budget."
+      },
+      {
+        "q": "How does the cue-to-cue estimator work?",
+        "a": "It multiplies cue count by an average minutes-per-cue, adds scene reset time, breaks and a redo allowance, then shows both the estimated cue-to-cue hours and a padded tech-day load with time for notes and repairs."
+      },
+      {
+        "q": "Does it handle ticket revenue and break-even?",
+        "a": "Yes. The Show Budget Allocator and Production Budget tab compare total costs with projected ticket revenue at your price, seat count, performances and fill rate, and show the number of tickets needed to break even."
+      }
+    ],
+    "buyTitle": "Get the CueBinder Community Theatre Production Binder",
+    "buyLead": "Everything you need to call rehearsals, track cues, estimate scene timing and keep the show budget honest — without a monthly subscription or a pile of half-built spreadsheets.",
+    "buyBullets": [
+      "4-tab rehearsal, cue, timing and budget workbook (.xlsx)",
+      "Production starter (.csv) and two useful PDFs",
+      "Works offline, keeps forever, no monthly fees",
+      "14-day money-back guarantee"
+    ],
+    "buyKicker": "One-time payment",
+    "buyMicro": "Instant download · 4 files · Works offline"
+  },
+  "tools": [
+    {
+      "slug": "rehearsal-call-builder",
+      "name": "Rehearsal Schedule & Call-Time Calculator",
+      "navLabel": "Rehearsal Call Builder",
+      "navHint": "Call time and end time",
+      "cardTitle": "Rehearsal Schedule & Call-Time Calculator",
+      "cardDescription": "Turn pages, scene changes, breaks and buffer time into a realistic rehearsal end time and cast call.",
+      "cardCta": "Build a call",
+      "icon": "calendar",
+      "seoTitle": "Rehearsal Schedule & Call-Time Calculator (Free) | CueBinder",
+      "seoDescription": "Free rehearsal call calculator for stage managers: enter start time, pages, minutes per page, scene changes, breaks and buffer to get cast call, end time and total minutes.",
+      "eyebrow": "Free stage manager tool",
+      "heroTitle": "Rehearsal Schedule & Call-Time Calculator",
+      "heroLead": "Build a rehearsal call that ends when you say it will — with breaks, scene changes and buffer already included.",
+      "metaPills": [
+        "No sign-up",
+        "Clock time output",
+        "Works on mobile"
+      ],
+      "intro": "Rehearsal schedules go wrong when pages are timed but transitions and breaks are not. This calculator adds page time, scene changes, breaks and a buffer percentage, then works backwards to a cast call time and forward to a realistic end time.",
+      "formulaTitle": "How the rehearsal call is built",
+      "formulaLead": "Start with working time, add the things that always happen, and give the call a buffer before the cast arrives.",
+      "formulas": [
+        {
+          "label": "Page work time",
+          "code": "Pages × Minutes per page",
+          "note": "Use your actual pace for the scene type, not the fastest read-through."
+        },
+        {
+          "label": "Transition and break time",
+          "code": "Scene changes × Change minutes + Breaks × Break minutes",
+          "note": "Physical scene changes and water breaks consume real rehearsal minutes."
+        },
+        {
+          "label": "Buffered rehearsal length",
+          "code": "(Page time + Transitions + Breaks) × (1 + Buffer % ÷ 100)",
+          "note": "Buffer covers late starts, notes and a scene that needs one more pass."
+        },
+        {
+          "label": "Cast call time",
+          "code": "Rehearsal start − Call offset",
+          "note": "A 15–20 minute cast call lets actors warm up and sign in before work begins."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Pages covered",
+            "Script pages for this call",
+            "42 pages"
+          ],
+          [
+            "Page work time",
+            "42 × 2.2 min",
+            "92.4 min"
+          ],
+          [
+            "Scene changes",
+            "6 × 3 min",
+            "18.0 min"
+          ],
+          [
+            "Breaks",
+            "2 × 10 min",
+            "20.0 min"
+          ],
+          [
+            "Base rehearsal",
+            "92.4 + 18 + 20",
+            "130.4 min"
+          ],
+          [
+            "Buffer at 10%",
+            "130.4 × 0.10",
+            "13.0 min"
+          ],
+          [
+            "Total call length",
+            "130.4 + 13.0",
+            "143.4 min"
+          ],
+          [
+            "Cast call",
+            "6:30 PM − 15 min",
+            "6:15 PM"
+          ],
+          [
+            "Estimated end",
+            "6:30 PM + 143.4 min",
+            "8:53 PM"
+          ]
+        ]
+      },
+      "howToTitle": "How to build a rehearsal call the cast can trust",
+      "steps": [
+        "Choose the real start time in 24-hour decimal form, such as 18.5 for 6:30 PM.",
+        "Enter the script pages you intend to cover, then set a minutes-per-page pace that matches the scene and cast experience.",
+        "Count scene changes and give each one a realistic change time, especially for a community set with volunteer crew.",
+        "Add breaks and a buffer percentage; a 10% buffer is a good default for a working rehearsal.",
+        "Check the cast call and end time, then copy them into the call sheet or group message before rehearsal day."
+      ],
+      "notes": [
+        {
+          "heading": "A rehearsal call is a promise, not a guess",
+          "body": "When a call sheet says 6:30 to 9:00 and the room keeps working until 9:40, volunteers stop trusting the schedule. Building buffers and breaks into the call makes the end time believable. If the cast finishes early, everyone leaves with energy for the next night."
+        },
+        {
+          "heading": "Pages per hour changes with the work",
+          "body": "A standing read-through moves faster than a blocking rehearsal with a new set. Actoring pages with movement, props and music takes longer than dialogue-only scenes. Keep two pace numbers in your binder: one for table work and one for staging, then use the right one for the call."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is a realistic rehearsal buffer?",
+          "a": "Use 10% for a normal working rehearsal and 15% for a first stumble-through or a tech rehearsal with new crew. The buffer covers late starts, notes and the one scene that needs another pass."
+        },
+        {
+          "q": "How early should the cast be called?",
+          "a": "A 15-minute cast call is standard for community theatre. Add more if actors need makeup, mic checks or a long note session. The calculator subtracts your chosen offset from the rehearsal start to show the call time."
+        },
+        {
+          "q": "Should breaks be included in the total rehearsal length?",
+          "a": "Yes. A break is time the cast and stage manager are still in the building. If you need the room released by a certain time, the break belongs in the schedule rather than being treated as extra time."
+        }
+      ],
+      "calc": {
+        "title": "Rehearsal Schedule & Call-Time Calculator",
+        "subtitle": "Pages, changes, breaks and buffer to a real call and end time.",
+        "kicker": "Rehearsal call",
+        "note": "Enter the start time as a decimal hour (18.5 = 6:30 PM). The result assumes the room is ready at that time.",
+        "presets": [
+          {
+            "key": "act1-blocking",
+            "label": "Act 1 blocking · 42 pages",
+            "values": {
+              "startTime": 18.5,
+              "pages": 42,
+              "minutesPerPage": 2.2,
+              "sceneChanges": 6,
+              "changeMinutes": 3,
+              "breakCount": 2,
+              "breakMinutes": 10,
+              "bufferPct": 10,
+              "callOffsetMinutes": 15
+            }
+          },
+          {
+            "key": "stumble-through",
+            "label": "Stumble-through · full act",
+            "values": {
+              "startTime": 18.5,
+              "pages": 68,
+              "minutesPerPage": 1.8,
+              "sceneChanges": 9,
+              "changeMinutes": 2.5,
+              "breakCount": 1,
+              "breakMinutes": 10,
+              "bufferPct": 12,
+              "callOffsetMinutes": 15
+            }
+          },
+          {
+            "key": "table-work",
+            "label": "Table work · 24 pages",
+            "values": {
+              "startTime": 19,
+              "pages": 24,
+              "minutesPerPage": 2.8,
+              "sceneChanges": 2,
+              "changeMinutes": 2,
+              "breakCount": 1,
+              "breakMinutes": 10,
+              "bufferPct": 8,
+              "callOffsetMinutes": 20
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "startTime",
+            "label": "Rehearsal start (24h)",
+            "type": "number",
+            "default": 18.5,
+            "min": 0,
+            "max": 23.9,
+            "step": 0.25,
+            "hint": "18.5 = 6:30 PM, 19 = 7:00 PM"
+          },
+          {
+            "key": "pages",
+            "label": "Script pages",
+            "type": "number",
+            "default": 42,
+            "min": 1,
+            "step": 1,
+            "unit": "pp"
+          },
+          {
+            "key": "minutesPerPage",
+            "label": "Minutes per page",
+            "type": "number",
+            "default": 2.2,
+            "min": 0.1,
+            "max": 10,
+            "step": 0.1,
+            "unit": "min"
+          },
+          {
+            "key": "sceneChanges",
+            "label": "Scene changes",
+            "type": "number",
+            "default": 6,
+            "min": 0,
+            "max": 50,
+            "step": 1
+          },
+          {
+            "key": "changeMinutes",
+            "label": "Minutes per change",
+            "type": "number",
+            "default": 3,
+            "min": 0,
+            "step": 0.5,
+            "unit": "min"
+          },
+          {
+            "key": "breakCount",
+            "label": "Breaks",
+            "type": "number",
+            "default": 2,
+            "min": 0,
+            "max": 6,
+            "step": 1
+          },
+          {
+            "key": "breakMinutes",
+            "label": "Minutes per break",
+            "type": "number",
+            "default": 10,
+            "min": 0,
+            "step": 5,
+            "unit": "min"
+          },
+          {
+            "key": "bufferPct",
+            "label": "Buffer",
+            "type": "range",
+            "default": 10,
+            "min": 0,
+            "max": 30,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "callOffsetMinutes",
+            "label": "Cast call offset",
+            "type": "number",
+            "default": 15,
+            "min": 0,
+            "max": 60,
+            "step": 5,
+            "unit": "min"
+          }
+        ],
+        "compute": "function clock(h){var t=((h%24)+24)%24;var hh=Math.floor(t);var mm=Math.round((t-hh)*60);if(mm===60){hh=(hh+1)%24;mm=0;}var ap=hh>=12?'PM':'AM';var h12=hh%12;if(h12===0){h12=12;}return h12+':'+(mm<10?'0':'')+mm+' '+ap;}var start=Math.max(0,Math.min(23.9,Number(v.startTime)));var pages=Math.max(0,Number(v.pages));var perPage=Math.max(0,Number(v.minutesPerPage));var changes=Math.max(0,Number(v.sceneChanges))*Math.max(0,Number(v.changeMinutes));var breaks=Math.max(0,Number(v.breakCount))*Math.max(0,Number(v.breakMinutes));var pageTime=pages*perPage;var base=pageTime+changes+breaks;var buffer=base*Math.max(0,Number(v.bufferPct))/100;var total=base+buffer;var end=start+total/60;var call=start-Math.max(0,Number(v.callOffsetMinutes))/60;return {totalMinutes:total,endTime:clock(end),castCallTime:clock(call),bufferMinutes:buffer,pageMinutes:pageTime,transitionMinutes:changes,breakMinutesTotal:breaks};",
+        "results": [
+          {
+            "key": "totalMinutes",
+            "label": "Rehearsal length",
+            "format": "integer",
+            "sub": "Includes scene changes, breaks and buffer"
+          },
+          {
+            "key": "endTime",
+            "label": "Estimated end time",
+            "format": "text",
+            "sub": "After page work, transitions, breaks and buffer"
+          },
+          {
+            "key": "castCallTime",
+            "label": "Cast call time",
+            "format": "text",
+            "sub": "Rehearsal start minus call offset"
+          },
+          {
+            "key": "bufferMinutes",
+            "label": "Buffer minutes",
+            "format": "integer",
+            "sub": "Reserved for notes and overruns"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "pageMinutes",
+            "label": "Page work time",
+            "format": "integer"
+          },
+          {
+            "key": "transitionMinutes",
+            "label": "Scene change time",
+            "format": "integer"
+          },
+          {
+            "key": "breakMinutesTotal",
+            "label": "Break time",
+            "format": "integer"
+          },
+          {
+            "key": "bufferMinutes",
+            "label": "Buffer time",
+            "format": "integer"
+          },
+          {
+            "key": "totalMinutes",
+            "label": "Total call length",
+            "format": "integer"
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.totalMinutes > 180",
+            "level": "warn",
+            "text": "This call runs over three hours. Check whether the page count is realistic for one rehearsal or split the work across two calls."
+          },
+          {
+            "when": "v.bufferPct < 5",
+            "level": "warn",
+            "text": "A buffer below 5% leaves no room for late arrivals, notes or a scene that needs one more pass."
+          },
+          {
+            "when": "v.pages > 55",
+            "level": "info",
+            "text": "More than 55 pages is a large call. Confirm the cast can stay for the full block and that the room is booked long enough."
+          },
+          {
+            "when": "m.totalMinutes > 0",
+            "level": "ok",
+            "text": "Copy the call and end time into the call sheet, then update the page range after rehearsal."
+          }
+        ],
+        "copy": {
+          "title": "CUEBINDER — REHEARSAL CALL",
+          "lines": [
+            "Rehearsal start: {startTime} (24h) · pages: {pages} · pace: {minutesPerPage} min/page",
+            "Scene changes: {sceneChanges} × {changeMinutes} min · breaks: {breakCount} × {breakMinutes} min",
+            "Buffer: {bufferPct}% ({bufferMinutes} min)",
+            "Cast call: {castCallTime} · estimated end: {endTime}",
+            "Total call length: {totalMinutes} minutes"
+          ],
+          "footer": "Confirm room availability and cast conflicts before sending the call sheet."
+        }
+      }
+    },
+    {
+      "slug": "tech-week-timer",
+      "name": "Tech Week Cue-to-Cue Timing Estimator",
+      "navLabel": "Tech Week Timer",
+      "navHint": "Cue-to-cue and tech day",
+      "cardTitle": "Tech Week Cue-to-Cue Timing Estimator",
+      "cardDescription": "Estimate cue-to-cue hours, scene resets, redo time and a realistic tech-day load from cue count and scene changes.",
+      "cardCta": "Time tech week",
+      "icon": "clock",
+      "seoTitle": "Tech Week Cue-to-Cue Timing Calculator (Free) | CueBinder",
+      "seoDescription": "Free tech week calculator for stage managers: estimate cue-to-cue hours from cue count, minutes per cue, scene resets, breaks and redo percentage, plus a padded tech-day load.",
+      "eyebrow": "Free tech week tool",
+      "heroTitle": "Tech Week Cue-to-Cue Timing Estimator",
+      "heroLead": "Know how long cue-to-cue will really take before you promise the crew a 10 PM finish.",
+      "metaPills": [
+        "No sign-up",
+        "Cues + resets + redo",
+        "Works on mobile"
+      ],
+      "intro": "Cue-to-cue is never just cue count times a minute. Scene resets, breaks and redo passes turn a tidy estimate into a long night. This calculator builds a realistic cue-to-cue block, then adds a tech-day load with room for notes and repairs.",
+      "formulaTitle": "How the tech-week estimate is built",
+      "formulaLead": "Start with cue execution time, add resets and breaks, then apply a redo allowance for stops, notes and missed cues.",
+      "formulas": [
+        {
+          "label": "Cue execution time",
+          "code": "Cue count × Minutes per cue",
+          "note": "Use the average across lights, sound, fly and projection cues."
+        },
+        {
+          "label": "Scene reset time",
+          "code": "Scenes × Reset minutes",
+          "note": "Resets include moving set pieces, checking props and clearing the stage."
+        },
+        {
+          "label": "Cue-to-cue block",
+          "code": "(Cue time + Reset time) × (1 + Redo % ÷ 100) + Breaks",
+          "note": "Redo time covers stops, notes and a second pass at transitions."
+        },
+        {
+          "label": "Tech-day load",
+          "code": "Cue-to-cue block × 1.20",
+          "note": "The extra 20% covers pre-show setup, notes and small repairs."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Cues",
+            "Total cues in the show",
+            "86 cues"
+          ],
+          [
+            "Cue execution",
+            "86 × 1.8 min",
+            "154.8 min"
+          ],
+          [
+            "Scene resets",
+            "9 scenes × 2.5 min",
+            "22.5 min"
+          ],
+          [
+            "Subtotal",
+            "154.8 + 22.5",
+            "177.3 min"
+          ],
+          [
+            "Redo allowance at 15%",
+            "177.3 × 0.15",
+            "26.6 min"
+          ],
+          [
+            "Breaks",
+            "2 × 15 min",
+            "30.0 min"
+          ],
+          [
+            "Cue-to-cue block",
+            "177.3 + 26.6 + 30",
+            "233.9 min"
+          ],
+          [
+            "Tech-day load",
+            "233.9 × 1.20",
+            "280.7 min"
+          ],
+          [
+            "Crew call length",
+            "4 hr 41 min",
+            "4.7 hr"
+          ]
+        ]
+      },
+      "howToTitle": "How to plan a cue-to-cue that ends on time",
+      "steps": [
+        "Count every cue in the current cue sheet, including light, sound, fly and projection cues.",
+        "Set an average minutes per cue from your last tech rehearsal; a complex musical cue can take longer than a light cue.",
+        "Enter the number of scenes and a realistic reset time for each change, including prop checks and stage clearing.",
+        "Add breaks and a redo percentage. A first cue-to-cue usually needs 15–25% redo time for stops and notes.",
+        "Check the cue-to-cue block and the padded tech-day load, then set the crew call with the larger number."
+      ],
+      "notes": [
+        {
+          "heading": "Cue-to-cue is a stop-and-start rehearsal",
+          "body": "The stage manager stops after each cue, checks the look or sound, writes a note and runs the transition again. That is why cue count times a minute understates the night. The redo allowance is not padding; it is the work of fixing the cue after seeing it."
+        },
+        {
+          "heading": "Protect the crew's turnaround",
+          "body": "A tech-day load that runs past midnight makes the next rehearsal worse. If the estimate shows a long day, cut the cue list into priority cues and move cosmetic cues to a polish pass. The crew will thank you, and the show will still open."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How many minutes should I allow per cue?",
+          "a": "Start with 1.5–2 minutes for a community theatre cue-to-cue and adjust from your last production. Complex scene changes, fly cues or live music cues can take longer; a simple light cue can take less."
+        },
+        {
+          "q": "What is a realistic redo percentage?",
+          "a": "Use 15% for a familiar cast and tech crew, 20–25% for a first cue-to-cue or a new venue. The percentage adds time for stops, notes and a second pass at the transition."
+        },
+        {
+          "q": "Should scene resets be counted separately from cues?",
+          "a": "Yes. A cue executes a light or sound change, while a scene reset moves set pieces and props. Counting resets separately prevents the cue-to-cue estimate from assuming the stage changes itself."
+        }
+      ],
+      "calc": {
+        "title": "Tech Week Cue-to-Cue Timing Estimator",
+        "subtitle": "Cue count, resets, redo time and a padded tech-day load.",
+        "kicker": "Tech week load",
+        "note": "Use your actual cue sheet count. The estimate includes a 20% tech-day load on top of the cue-to-cue block.",
+        "presets": [
+          {
+            "key": "one-act-play",
+            "label": "One-act play · 54 cues",
+            "values": {
+              "cueCount": 54,
+              "minutesPerCue": 1.6,
+              "sceneCount": 6,
+              "resetMinutes": 2.5,
+              "breakCount": 2,
+              "breakMinutes": 15,
+              "redoPct": 15
+            }
+          },
+          {
+            "key": "full-musical",
+            "label": "Musical · 132 cues",
+            "values": {
+              "cueCount": 132,
+              "minutesPerCue": 1.9,
+              "sceneCount": 14,
+              "resetMinutes": 3.5,
+              "breakCount": 3,
+              "breakMinutes": 12,
+              "redoPct": 20
+            }
+          },
+          {
+            "key": "school-showcase",
+            "label": "School showcase · 38 cues",
+            "values": {
+              "cueCount": 38,
+              "minutesPerCue": 1.4,
+              "sceneCount": 8,
+              "resetMinutes": 2,
+              "breakCount": 1,
+              "breakMinutes": 10,
+              "redoPct": 25
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "cueCount",
+            "label": "Cue count",
+            "type": "number",
+            "default": 86,
+            "min": 0,
+            "step": 1,
+            "hint": "Total cues across lights, sound, fly and projection"
+          },
+          {
+            "key": "minutesPerCue",
+            "label": "Minutes per cue",
+            "type": "number",
+            "default": 1.8,
+            "min": 0.1,
+            "max": 10,
+            "step": 0.1,
+            "unit": "min"
+          },
+          {
+            "key": "sceneCount",
+            "label": "Scenes",
+            "type": "number",
+            "default": 9,
+            "min": 0,
+            "step": 1
+          },
+          {
+            "key": "resetMinutes",
+            "label": "Minutes per reset",
+            "type": "number",
+            "default": 2.5,
+            "min": 0,
+            "step": 0.5,
+            "unit": "min"
+          },
+          {
+            "key": "breakCount",
+            "label": "Breaks",
+            "type": "number",
+            "default": 2,
+            "min": 0,
+            "max": 6,
+            "step": 1
+          },
+          {
+            "key": "breakMinutes",
+            "label": "Minutes per break",
+            "type": "number",
+            "default": 15,
+            "min": 0,
+            "step": 5,
+            "unit": "min"
+          },
+          {
+            "key": "redoPct",
+            "label": "Redo allowance",
+            "type": "range",
+            "default": 15,
+            "min": 0,
+            "max": 40,
+            "step": 1,
+            "unit": "%"
+          }
+        ],
+        "compute": "var cues=Math.max(0,Number(v.cueCount));var perCue=Math.max(0,Number(v.minutesPerCue));var scenes=Math.max(0,Number(v.sceneCount));var reset=Math.max(0,Number(v.resetMinutes));var breaks=Math.max(0,Number(v.breakCount))*Math.max(0,Number(v.breakMinutes));var redoPct=Math.max(0,Number(v.redoPct));var cueMinutes=cues*perCue;var resetMinutes=scenes*reset;var base=cueMinutes+resetMinutes;var redoMinutes=base*redoPct/100;var totalMinutes=base+redoMinutes+breaks;var cueToCueHours=totalMinutes/60;var techDayHours=totalMinutes*1.2/60;return {cueToCueHours:cueToCueHours,techDayHours:techDayHours,cueMinutes:cueMinutes,resetMinutes:resetMinutes,baseMinutes:base,redoMinutes:redoMinutes,breakMinutesTotal:breaks,totalMinutes:totalMinutes};",
+        "results": [
+          {
+            "key": "cueToCueHours",
+            "label": "Cue-to-cue block",
+            "format": "number",
+            "digits": 1,
+            "sub": "Cues, resets, redo and breaks"
+          },
+          {
+            "key": "techDayHours",
+            "label": "Tech-day load",
+            "format": "number",
+            "digits": 1,
+            "sub": "Cue-to-cue plus 20% for setup and notes"
+          },
+          {
+            "key": "cueMinutes",
+            "label": "Cue execution time",
+            "format": "integer",
+            "sub": "Cue count × minutes per cue"
+          },
+          {
+            "key": "breakMinutesTotal",
+            "label": "Break time",
+            "format": "integer",
+            "sub": "Total scheduled breaks"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "cueMinutes",
+            "label": "Cue execution",
+            "format": "integer"
+          },
+          {
+            "key": "resetMinutes",
+            "label": "Scene resets",
+            "format": "integer"
+          },
+          {
+            "key": "baseMinutes",
+            "label": "Cue + reset subtotal",
+            "format": "integer"
+          },
+          {
+            "key": "redoMinutes",
+            "label": "Redo allowance",
+            "format": "integer"
+          },
+          {
+            "key": "breakMinutesTotal",
+            "label": "Breaks",
+            "format": "integer"
+          },
+          {
+            "key": "totalMinutes",
+            "label": "Cue-to-cue total",
+            "format": "integer"
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.cueToCueHours > 4.5",
+            "level": "warn",
+            "text": "The cue-to-cue block is over 4.5 hours before the tech-day load. Consider splitting the cue list or moving cosmetic cues to a polish pass."
+          },
+          {
+            "when": "v.redoPct < 10",
+            "level": "info",
+            "text": "A redo allowance below 10% is optimistic for a first cue-to-cue. Stops and notes almost always add time."
+          },
+          {
+            "when": "v.cueCount === 0",
+            "level": "warn",
+            "text": "Add the cue count from the current cue sheet before using this estimate for the crew call."
+          },
+          {
+            "when": "m.techDayHours > 0",
+            "level": "ok",
+            "text": "Set the crew call from the tech-day load, then confirm the venue's curfew and load-out window."
+          }
+        ],
+        "copy": {
+          "title": "CUEBINDER — TECH WEEK TIMING",
+          "lines": [
+            "Cues: {cueCount} × {minutesPerCue} min · scenes: {sceneCount} × {resetMinutes} min",
+            "Redo allowance: {redoPct}% · breaks: {breakCount} × {breakMinutes} min",
+            "Cue-to-cue block: {cueToCueHours} hours",
+            "Tech-day load with 20% setup and notes: {techDayHours} hours",
+            "Break time: {breakMinutesTotal} minutes"
+          ],
+          "footer": "Confirm the venue curfew and crew availability before locking the tech call."
+        }
+      }
+    },
+    {
+      "slug": "scene-runtime-estimator",
+      "name": "Act & Scene Run-Time Pacing Calculator",
+      "navLabel": "Scene Runtime Estimator",
+      "navHint": "Dialogue, staging and interval",
+      "cardTitle": "Act & Scene Run-Time Pacing Calculator",
+      "cardDescription": "Estimate dialogue, staging, transitions and interval time for a full act or show from script pages and word count.",
+      "cardCta": "Time the show",
+      "icon": "clock",
+      "seoTitle": "Act & Scene Run-Time Pacing Calculator (Free) | CueBinder",
+      "seoDescription": "Free theatre run-time calculator: combine dialogue words, words per minute, script pages, staging time, scene changes and interval to estimate show length and rehearsal target.",
+      "eyebrow": "Free pacing tool",
+      "heroTitle": "Act & Scene Run-Time Pacing Calculator",
+      "heroLead": "Know whether the show runs 85 minutes or 110 before the first invited preview.",
+      "metaPills": [
+        "No sign-up",
+        "Dialogue + staging",
+        "Works on mobile"
+      ],
+      "intro": "Run time is more than dialogue. This calculator combines spoken words at a realistic pace, script pages that include stage business, scene-change transitions and the interval, then adds a rehearsal target with a little breathing room.",
+      "formulaTitle": "How the run time is estimated",
+      "formulaLead": "Dialogue and staging are timed separately, because a page of quick dialogue and a page of physical comedy do not move at the same speed.",
+      "formulas": [
+        {
+          "label": "Dialogue time",
+          "code": "Dialogue words ÷ Words per minute",
+          "note": "A community theatre pace is often 130–150 words per minute."
+        },
+        {
+          "label": "Staging and transition time",
+          "code": "Pages × Stage minutes per page + Scene changes × Change minutes",
+          "note": "Silent business, entrances, exits and scene changes all add real time."
+        },
+        {
+          "label": "Run time with interval",
+          "code": "Dialogue + Staging + Transitions + Interval",
+          "note": "The interval is part of the audience's evening even though it is not part of the acts."
+        },
+        {
+          "label": "Rehearsal target",
+          "code": "Run time × 1.10",
+          "note": "A 10% cushion covers applause, pace drift and a first preview."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Dialogue words",
+            "Spoken words in the script",
+            "8,200 words"
+          ],
+          [
+            "Dialogue time",
+            "8,200 ÷ 145",
+            "56.6 min"
+          ],
+          [
+            "Staging time",
+            "68 pages × 0.35 min",
+            "23.8 min"
+          ],
+          [
+            "Scene changes",
+            "14 × 0.75 min",
+            "10.5 min"
+          ],
+          [
+            "Run time before interval",
+            "56.6 + 23.8 + 10.5",
+            "90.9 min"
+          ],
+          [
+            "Interval",
+            "Scheduled intermission",
+            "15.0 min"
+          ],
+          [
+            "Run time with interval",
+            "90.9 + 15.0",
+            "105.9 min"
+          ],
+          [
+            "Rehearsal target",
+            "105.9 × 1.10",
+            "116.5 min"
+          ],
+          [
+            "Run time in hours",
+            "105.9 ÷ 60",
+            "1.77 hr"
+          ]
+        ]
+      },
+      "howToTitle": "How to pace a show before the first preview",
+      "steps": [
+        "Count spoken dialogue words from the script, not total words including stage directions.",
+        "Choose a words-per-minute pace from a table read or previous production; do not use a film-acting pace for a proscenium stage.",
+        "Add staging minutes per page for physical business, entrances and exits that are not captured in dialogue time.",
+        "Count scene changes and give each one a realistic change time, especially if the crew is volunteer.",
+        "Add the interval, compare with your slot, and use the rehearsal target to decide what to cut or tighten."
+      ],
+      "notes": [
+        {
+          "heading": "Why table reads run short",
+          "body": "A table read has no entrances, no scene changes and no pauses for laughter or movement. It is useful for checking dialogue pace, but it is not a run time. The calculator adds staging and transitions so the number you give the venue matches the evening the audience will actually experience."
+        },
+        {
+          "heading": "Cut the transition, not the dialogue",
+          "body": "When a show runs long, the first instinct is to trim lines. A slow scene change can cost more than a page of dialogue. Time the transitions in rehearsal, assign crew positions and rehearse the changes before cutting the script."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What is a normal speaking pace for theatre dialogue?",
+          "a": "Many stage productions sit between 130 and 160 words per minute, slower than conversational speech because of projection, pauses and physical action. Measure a rehearsal table read to find your cast's real pace."
+        },
+        {
+          "q": "Should the interval be included in the show run time?",
+          "a": "Include it when telling the venue, box office or audience how long the evening lasts. Keep a separate act-only run time for pacing notes and rehearsal planning."
+        },
+        {
+          "q": "How many minutes per page should I allow for staging?",
+          "a": "Start with 0.3–0.4 minutes per page for a dialogue-led play and raise it for physical comedy, dance or complex entrances. The exact number matters less than using the same convention across the whole show."
+        }
+      ],
+      "calc": {
+        "title": "Act & Scene Run-Time Pacing Calculator",
+        "subtitle": "Dialogue, staging, transitions and interval to a realistic show length.",
+        "kicker": "Show run time",
+        "note": "Use spoken dialogue words only. Stage directions and scene changes are handled by the staging and transition fields.",
+        "presets": [
+          {
+            "key": "dialogue-play",
+            "label": "Dialogue play · 68 pages",
+            "values": {
+              "dialogueWords": 8200,
+              "wordsPerMinute": 145,
+              "pages": 68,
+              "stageMinutesPerPage": 0.35,
+              "sceneChanges": 14,
+              "changeMinutes": 0.75,
+              "intermissionMinutes": 15
+            }
+          },
+          {
+            "key": "physical-comedy",
+            "label": "Physical comedy · 54 pages",
+            "values": {
+              "dialogueWords": 5200,
+              "wordsPerMinute": 150,
+              "pages": 54,
+              "stageMinutesPerPage": 0.7,
+              "sceneChanges": 12,
+              "changeMinutes": 1.25,
+              "intermissionMinutes": 0
+            }
+          },
+          {
+            "key": "school-musical",
+            "label": "School musical · 92 pages",
+            "values": {
+              "dialogueWords": 6800,
+              "wordsPerMinute": 140,
+              "pages": 92,
+              "stageMinutesPerPage": 0.55,
+              "sceneChanges": 18,
+              "changeMinutes": 1.5,
+              "intermissionMinutes": 15
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "dialogueWords",
+            "label": "Dialogue words",
+            "type": "number",
+            "default": 8200,
+            "min": 0,
+            "step": 100,
+            "unit": "words",
+            "hint": "Spoken words only, not stage directions"
+          },
+          {
+            "key": "wordsPerMinute",
+            "label": "Words per minute",
+            "type": "number",
+            "default": 145,
+            "min": 60,
+            "max": 240,
+            "step": 5,
+            "unit": "wpm"
+          },
+          {
+            "key": "pages",
+            "label": "Script pages",
+            "type": "number",
+            "default": 68,
+            "min": 0,
+            "step": 1,
+            "unit": "pp"
+          },
+          {
+            "key": "stageMinutesPerPage",
+            "label": "Staging per page",
+            "type": "number",
+            "default": 0.35,
+            "min": 0,
+            "max": 3,
+            "step": 0.05,
+            "unit": "min"
+          },
+          {
+            "key": "sceneChanges",
+            "label": "Scene changes",
+            "type": "number",
+            "default": 14,
+            "min": 0,
+            "max": 60,
+            "step": 1
+          },
+          {
+            "key": "changeMinutes",
+            "label": "Minutes per change",
+            "type": "number",
+            "default": 0.75,
+            "min": 0,
+            "step": 0.25,
+            "unit": "min"
+          },
+          {
+            "key": "intermissionMinutes",
+            "label": "Interval",
+            "type": "number",
+            "default": 15,
+            "min": 0,
+            "max": 45,
+            "step": 5,
+            "unit": "min"
+          }
+        ],
+        "compute": "var words=Math.max(0,Number(v.dialogueWords));var wpm=Math.max(60,Number(v.wordsPerMinute));var pages=Math.max(0,Number(v.pages));var stagePerPage=Math.max(0,Number(v.stageMinutesPerPage));var changes=Math.max(0,Number(v.sceneChanges)*Math.max(0,Number(v.changeMinutes)));var intermission=Math.max(0,Number(v.intermissionMinutes));var dialogueMinutes=words/wpm;var stagingMinutes=pages*stagePerPage;var runMinutes=dialogueMinutes+stagingMinutes+changes;var runWithIntermission=runMinutes+intermission;var runtimeHours=runWithIntermission/60;var rehearsalTarget=runWithIntermission*1.1;return {runMinutes:runMinutes,runWithIntermission:runWithIntermission,runtimeHours:runtimeHours,rehearsalTarget:rehearsalTarget,dialogueMinutes:dialogueMinutes,stagingMinutes:stagingMinutes,transitionMinutes:changes,intermissionMinutes:intermission};",
+        "results": [
+          {
+            "key": "runMinutes",
+            "label": "Act run time",
+            "format": "integer",
+            "sub": "Dialogue, staging and scene changes"
+          },
+          {
+            "key": "runWithIntermission",
+            "label": "Run time with interval",
+            "format": "integer",
+            "sub": "Total evening length"
+          },
+          {
+            "key": "runtimeHours",
+            "label": "Run time in hours",
+            "format": "number",
+            "digits": 2,
+            "sub": "With interval included"
+          },
+          {
+            "key": "rehearsalTarget",
+            "label": "Rehearsal target",
+            "format": "integer",
+            "sub": "10% cushion for pace drift and previews"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "dialogueMinutes",
+            "label": "Dialogue time",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "stagingMinutes",
+            "label": "Staging time",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "transitionMinutes",
+            "label": "Scene changes",
+            "format": "number",
+            "digits": 1
+          },
+          {
+            "key": "intermissionMinutes",
+            "label": "Interval",
+            "format": "integer"
+          },
+          {
+            "key": "runMinutes",
+            "label": "Act run time",
+            "format": "integer"
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.runWithIntermission > 120",
+            "level": "warn",
+            "text": "The evening runs over two hours including the interval. Check venue curfew, crew overtime and audience comfort before locking the length."
+          },
+          {
+            "when": "m.transitionMinutes > m.dialogueMinutes * 0.2",
+            "level": "warn",
+            "text": "Scene changes are more than 20% of dialogue time. Rehearse transitions or simplify the set before cutting lines."
+          },
+          {
+            "when": "v.wordsPerMinute < 120",
+            "level": "info",
+            "text": "A pace below 120 words per minute is slow for most contemporary dialogue. Check whether the table read dragged or the script is stylized."
+          },
+          {
+            "when": "m.runMinutes > 0",
+            "level": "ok",
+            "text": "Re-time after the first run-through and update the interval once the venue confirms its schedule."
+          }
+        ],
+        "copy": {
+          "title": "CUEBINDER — SHOW RUN-TIME ESTIMATE",
+          "lines": [
+            "Dialogue: {dialogueWords} words at {wordsPerMinute} wpm = {dialogueMinutes} min",
+            "Staging: {pages} pages at {stageMinutesPerPage} min/page = {stagingMinutes} min",
+            "Scene changes: {sceneChanges} × {changeMinutes} min = {transitionMinutes} min",
+            "Act run time: {runMinutes} min · with {intermissionMinutes} min interval: {runWithIntermission} min",
+            "Rehearsal target with 10% cushion: {rehearsalTarget} min"
+          ],
+          "footer": "Confirm actual pace at the first run-through and check the venue's curfew."
+        }
+      }
+    },
+    {
+      "slug": "show-budget-allocator",
+      "name": "Community Theatre Show Budget Allocator",
+      "navLabel": "Show Budget Allocator",
+      "navHint": "Costs, revenue and break-even",
+      "cardTitle": "Community Theatre Show Budget Allocator",
+      "cardDescription": "Compare production costs with ticket revenue at your venue, performances, fill rate and ticket price.",
+      "cardCta": "Check the budget",
+      "icon": "wallet",
+      "seoTitle": "Community Theatre Show Budget & Break-Even Calculator (Free) | CueBinder",
+      "seoDescription": "Free community theatre budget calculator: add royalties, set, costumes, props, marketing and venue costs, compare with ticket revenue and see break-even attendance.",
+      "eyebrow": "Free show budget tool",
+      "heroTitle": "Community Theatre Show Budget Allocator",
+      "heroLead": "See what the run needs to sell before the first rehearsal — and which cost lines are eating the margin.",
+      "metaPills": [
+        "No sign-up",
+        "Break-even tickets",
+        "Works on mobile"
+      ],
+      "intro": "A community show can sell well and still lose money if the production budget is not checked against realistic attendance. This calculator totals royalties, set, costumes, props, marketing, venue and other costs, compares them with projected ticket revenue, and shows the break-even ticket count and attendance percentage.",
+      "formulaTitle": "How the show budget is checked",
+      "formulaLead": "Revenue depends on seats, performances and fill rate. Cost is the sum of the production lines. The gap between them is the number the committee needs to see.",
+      "formulas": [
+        {
+          "label": "Projected ticket revenue",
+          "code": "Ticket price × Seats × Performances × Fill % ÷ 100",
+          "note": "Fill rate should reflect previous shows, not opening-night optimism."
+        },
+        {
+          "label": "Total production cost",
+          "code": "Royalties + Set + Costumes + Props + Marketing + Venue + Other",
+          "note": "Include rights, rehearsal space and volunteer meal costs if the show pays them."
+        },
+        {
+          "label": "Net result",
+          "code": "Projected revenue − Total production cost",
+          "note": "A positive number is a surplus for the program; a negative number needs a funding plan."
+        },
+        {
+          "label": "Break-even tickets",
+          "code": "Total production cost ÷ Ticket price",
+          "note": "Divide by total available seats across all performances to get break-even attendance."
+        }
+      ],
+      "formulaTable": {
+        "head": [
+          "What you need",
+          "Formula",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Available seats",
+            "180 seats × 4 shows",
+            "720 seats"
+          ],
+          [
+            "Projected attendance",
+            "720 × 68%",
+            "489.6 tickets"
+          ],
+          [
+            "Ticket revenue",
+            "489.6 × $22",
+            "$10,771.20"
+          ],
+          [
+            "Royalties",
+            "Rights and scripts",
+            "$1,800.00"
+          ],
+          [
+            "Set + props",
+            "Build and dress",
+            "$3,000.00"
+          ],
+          [
+            "Costumes + marketing",
+            "Costume and promotion lines",
+            "$2,100.00"
+          ],
+          [
+            "Venue + other",
+            "Rental and operating costs",
+            "$2,100.00"
+          ],
+          [
+            "Total production cost",
+            "Sum of all cost lines",
+            "$9,000.00"
+          ],
+          [
+            "Net result",
+            "$10,771.20 − $9,000",
+            "$1,771.20"
+          ],
+          [
+            "Break-even tickets",
+            "$9,000 ÷ $22",
+            "409 tickets (57% fill)"
+          ]
+        ]
+      },
+      "howToTitle": "How to build a show budget the committee can defend",
+      "steps": [
+        "Enter the ticket price, house capacity and number of performances from the venue contract or season plan.",
+        "Choose a fill rate from the last two comparable productions; for a new program, use a conservative 55–65% and test a lower case.",
+        "Add rights, set, costumes, props, marketing, venue and other costs. Include small lines that usually get forgotten, such as meals and transport.",
+        "Compare projected revenue with total cost, then check break-even tickets and the break-even attendance percentage.",
+        "If the show is short, decide before rehearsals whether to cut a cost line, add a performance, raise the ticket price or secure a sponsor."
+      ],
+      "notes": [
+        {
+          "heading": "Fill rate is the hinges on the whole budget",
+          "body": "A 10-point swing in fill rate can move a community show from surplus to shortfall. Run the budget at your expected fill rate and at a pessimistic number. If the show only works at 90% capacity, the committee is betting on a sellout rather than planning one."
+        },
+        {
+          "heading": "Rights and venue costs arrive before ticket sales",
+          "body": "Royalties, scripts, venue deposits and set materials are often paid months before the box office opens. A budget that only looks at the final net hides the cash-flow pinch. Note the timing of large payments beside the budget so the treasurer knows when funds are needed."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How do I estimate a realistic fill rate?",
+          "a": "Use the actual attendance percentage from the last two or three comparable shows at the same venue. For a new group, start at 60% and test 50% as a downside. Opening-night enthusiasm is not a fill rate."
+        },
+        {
+          "q": "Should in-kind donations be included in the budget?",
+          "a": "Show them as a note or a separate line so donated lumber, printing or meals are visible without pretending they are cash. If you include in-kind value in the total cost, also include the matching donation in revenue so the net result stays honest."
+        },
+        {
+          "q": "What if ticket revenue does not cover the show?",
+          "a": "The calculator shows the gap and the break-even ticket count. The committee can then choose a smaller set, fewer performances, a sponsor, a higher ticket price or a fundraising event. Decide before spending on set and costumes, not after closing night."
+        }
+      ],
+      "calc": {
+        "title": "Community Theatre Show Budget Allocator",
+        "subtitle": "Ticket revenue, production costs, net result and break-even attendance.",
+        "kicker": "Show budget",
+        "note": "Use a realistic fill rate from comparable shows. The result is a planning estimate, not a cash-flow forecast.",
+        "presets": [
+          {
+            "key": "black-box-play",
+            "label": "Black-box play · 4 nights",
+            "values": {
+              "ticketPrice": 22,
+              "venueCapacity": 180,
+              "performances": 4,
+              "expectedFillPct": 68,
+              "royalties": 1800,
+              "setCost": 2400,
+              "costumes": 1200,
+              "props": 600,
+              "marketing": 900,
+              "venueRent": 1600,
+              "otherCost": 500
+            }
+          },
+          {
+            "key": "school-musical",
+            "label": "School musical · 3 nights",
+            "values": {
+              "ticketPrice": 15,
+              "venueCapacity": 420,
+              "performances": 3,
+              "expectedFillPct": 76,
+              "royalties": 2600,
+              "setCost": 3800,
+              "costumes": 2400,
+              "props": 1200,
+              "marketing": 1500,
+              "venueRent": 0,
+              "otherCost": 900
+            }
+          },
+          {
+            "key": "community-mystery",
+            "label": "Community mystery · 6 nights",
+            "values": {
+              "ticketPrice": 26,
+              "venueCapacity": 120,
+              "performances": 6,
+              "expectedFillPct": 58,
+              "royalties": 1200,
+              "setCost": 900,
+              "costumes": 700,
+              "props": 400,
+              "marketing": 650,
+              "venueRent": 1800,
+              "otherCost": 450
+            }
+          }
+        ],
+        "fields": [
+          {
+            "key": "ticketPrice",
+            "label": "Ticket price",
+            "type": "number",
+            "default": 22,
+            "min": 0,
+            "step": 1,
+            "prefix": "$"
+          },
+          {
+            "key": "venueCapacity",
+            "label": "Seats per show",
+            "type": "number",
+            "default": 180,
+            "min": 1,
+            "step": 10,
+            "unit": "seats"
+          },
+          {
+            "key": "performances",
+            "label": "Performances",
+            "type": "number",
+            "default": 4,
+            "min": 1,
+            "max": 40,
+            "step": 1
+          },
+          {
+            "key": "expectedFillPct",
+            "label": "Expected fill rate",
+            "type": "range",
+            "default": 68,
+            "min": 0,
+            "max": 100,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "key": "royalties",
+            "label": "Royalties & scripts",
+            "type": "number",
+            "default": 1800,
+            "min": 0,
+            "step": 50,
+            "prefix": "$"
+          },
+          {
+            "key": "setCost",
+            "label": "Set build",
+            "type": "number",
+            "default": 2400,
+            "min": 0,
+            "step": 50,
+            "prefix": "$"
+          },
+          {
+            "key": "costumes",
+            "label": "Costumes & makeup",
+            "type": "number",
+            "default": 1200,
+            "min": 0,
+            "step": 50,
+            "prefix": "$"
+          },
+          {
+            "key": "props",
+            "label": "Props",
+            "type": "number",
+            "default": 600,
+            "min": 0,
+            "step": 25,
+            "prefix": "$"
+          },
+          {
+            "key": "marketing",
+            "label": "Marketing",
+            "type": "number",
+            "default": 900,
+            "min": 0,
+            "step": 25,
+            "prefix": "$"
+          },
+          {
+            "key": "venueRent",
+            "label": "Venue rental",
+            "type": "number",
+            "default": 1600,
+            "min": 0,
+            "step": 50,
+            "prefix": "$"
+          },
+          {
+            "key": "otherCost",
+            "label": "Other costs",
+            "type": "number",
+            "default": 500,
+            "min": 0,
+            "step": 25,
+            "prefix": "$",
+            "hint": "Meals, transport, programs, insurance"
+          }
+        ],
+        "compute": "var price=Math.max(0,Number(v.ticketPrice));var capacity=Math.max(1,Number(v.venueCapacity));var shows=Math.max(1,Math.round(Number(v.performances)));var fill=Math.min(100,Math.max(0,Number(v.expectedFillPct)));var royalties=Math.max(0,Number(v.royalties));var setCost=Math.max(0,Number(v.setCost));var costumes=Math.max(0,Number(v.costumes));var props=Math.max(0,Number(v.props));var marketing=Math.max(0,Number(v.marketing));var venue=Math.max(0,Number(v.venueRent));var other=Math.max(0,Number(v.otherCost));var availableSeats=capacity*shows;var ticketsSold=availableSeats*fill/100;var revenue=ticketsSold*price;var totalCost=royalties+setCost+costumes+props+marketing+venue+other;var net=revenue-totalCost;var breakEvenTickets=price>0?totalCost/price:0;var breakEvenFill=availableSeats>0?breakEvenTickets/availableSeats*100:0;var costPerShow=totalCost/shows;var marketingPct=revenue>0?marketing/revenue*100:0;return {net:net,breakEvenTickets:breakEvenTickets,totalRevenue:revenue,totalCost:totalCost,availableSeats:availableSeats,ticketsSold:ticketsSold,breakEvenFill:breakEvenFill,costPerShow:costPerShow,marketingPct:marketingPct};",
+        "results": [
+          {
+            "key": "net",
+            "label": "Projected net",
+            "format": "currency",
+            "digits": 0,
+            "sub": "Ticket revenue minus total production cost"
+          },
+          {
+            "key": "breakEvenTickets",
+            "label": "Break-even tickets",
+            "format": "integer",
+            "sub": "Tickets needed to cover total cost"
+          },
+          {
+            "key": "totalRevenue",
+            "label": "Ticket revenue",
+            "format": "currency",
+            "digits": 0,
+            "sub": "At the expected fill rate"
+          },
+          {
+            "key": "totalCost",
+            "label": "Total production cost",
+            "format": "currency",
+            "digits": 0,
+            "sub": "All budget lines"
+          }
+        ],
+        "breakdown": [
+          {
+            "key": "availableSeats",
+            "label": "Available seats",
+            "format": "integer"
+          },
+          {
+            "key": "ticketsSold",
+            "label": "Projected tickets sold",
+            "format": "integer"
+          },
+          {
+            "key": "breakEvenFill",
+            "label": "Break-even attendance",
+            "format": "percent",
+            "digits": 1
+          },
+          {
+            "key": "costPerShow",
+            "label": "Cost per performance",
+            "format": "currency",
+            "digits": 0
+          },
+          {
+            "key": "marketingPct",
+            "label": "Marketing as % of revenue",
+            "format": "percent",
+            "digits": 1
+          }
+        ],
+        "tips": [
+          {
+            "when": "m.net < 0",
+            "level": "warn",
+            "text": "The show is projected to lose money at this fill rate. Test a lower cost line, a sponsor or a higher ticket price before rehearsals begin."
+          },
+          {
+            "when": "m.breakEvenFill > 80",
+            "level": "warn",
+            "text": "Break-even attendance is above 80% of capacity. That is a risky plan for a community show; build a downside case at 60% fill."
+          },
+          {
+            "when": "v.expectedFillPct < 50",
+            "level": "info",
+            "text": "A fill rate below 50% is conservative. Confirm it against the last two comparable shows before cutting the marketing budget."
+          },
+          {
+            "when": "m.net >= 0",
+            "level": "ok",
+            "text": "The show covers its budget at the expected fill rate. Keep the break-even ticket count visible through the run."
+          }
+        ],
+        "copy": {
+          "title": "CUEBINDER — SHOW BUDGET CHECK",
+          "lines": [
+            "Tickets: {performances} shows × {venueCapacity} seats at {expectedFillPct}% fill = {ticketsSold} tickets",
+            "Revenue: {totalRevenue} at {ticketPrice} per ticket",
+            "Total production cost: {totalCost} ({costPerShow} per show)",
+            "Projected net: {net}",
+            "Break-even tickets: {breakEvenTickets} ({breakEvenFill}% of available seats)"
+          ],
+          "footer": "Planning estimate only. Confirm venue, rights and marketing commitments before the run."
+        }
+      }
+    }
+  ],
+  "keywords": [
+    "community theatre rehearsal schedule template",
+    "stage management cue sheet template",
+    "tech week cue to cue schedule",
+    "theatre production binder printable",
+    "community theatre budget template",
+    "school play rehearsal calendar",
+    "stage manager call time calculator",
+    "scene runtime estimator",
+    "theatre tech week time calculator",
+    "community theatre ticket breakeven",
+    "school musical budget spreadsheet",
+    "stage manager production binder pdf",
+    "rehearsal report template theatre",
+    "theatre production planning kit",
+    "show budget vs ticket revenue calculator"
+  ],
+  "guides": [
+    "rehearsal-schedule-call-time-guide",
+    "tech-week-cue-to-cue-timing"
+  ]
+}

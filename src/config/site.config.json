@@ -1,0 +1,36 @@
+{
+  "slug": "cuebinder",
+  "siteId": "G08-cuebinder",
+  "brandName": "CueBinder",
+  "tagline": "Stage Management & Production Rehearsal Binder",
+  "niche": "Community and school theatre stage managers",
+  "siteUrl": "https://shizhenli.github.io",
+  "basePath": "/cuebinder",
+  "ga4MeasurementId": "",
+  "productName": "Community Theatre Production Binder",
+  "productShortName": "Production Binder",
+  "productPriceUsd": 19,
+  "checkoutUrl": "https://www.creem.io/payment/prod_7dhJeNcDWPsI3VthSJGXD6",
+  "supportEmail": "lshizhen56@gmail.com",
+  "serviceOnly": false,
+  "designVariant": "editorial-warm",
+  "heroImage": "/images/cuebinder-hero.jpg",
+  "guideSlugs": [
+    "rehearsal-schedule-call-time-guide",
+    "tech-week-cue-to-cue-timing"
+  ],
+  "tools": [
+    "/tools/rehearsal-call-builder/",
+    "/tools/tech-week-timer/",
+    "/tools/scene-runtime-estimator/",
+    "/tools/show-budget-allocator/"
+  ],
+  "theme": {
+    "bg": "#FBF8F5",
+    "surface": "#FFFFFF",
+    "ink": "#1C1917",
+    "accent": "#881337",
+    "accent_soft": "#FFE4E6",
+    "secondary": "#78350F"
+  }
+}
